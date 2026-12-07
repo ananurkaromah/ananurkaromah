@@ -23,11 +23,11 @@
 
 **Tech Stack:** Apache Airflow, PostgreSQL, dbt, Docker, Metabase.
 <br>**Highlights:**
-- Developed an Airflow + dbt ELT pipeline loading HM Land Registry Price Paid Data, ONS NSPL and postcodes.io into a bronze/silver/gold PostgreSQL warehouse, with monthly updates and a 2021-2025 historical backfill (5.2 million transactions).
-- Diagnosed data loss (row counts decreasing because the source file is not cumulative) and solved it with an idempotent UPSERT and an incremental dbt model.
-- Increased geographic coverage from 94.8% to 99.99% by fixing an ingestion defect (1 of 150 NSPL files) and adding ONS-first postcode reconciliation.
-- Added failure alerting (Discord webhook), atomic reference-table reloads, dbt data quality tests and GitHub Actions CI that builds the Airflow and dbt images and tests the dbt project on every push; verified end to end with a clean clone-and-run.
-- Delivered a three-tab Metabase dashboard on the gold layer (data quality KPIs, price trends and top districts by CAGR, segmentation by property type), flagging price outliers above £10M and applying minimum-sample rules to keep metrics reliable.
+Developed an Airflow + dbt ELT pipeline loading HM Land Registry Price Paid Data, ONS NSPL and postcodes.io into a bronze/silver/gold PostgreSQL warehouse, with monthly updates and a 2021-2025 historical backfill (5.3 million transactions).
+Diagnosed data loss (row counts decreasing because the source file is not cumulative) and solved it with an idempotent UPSERT and an incremental dbt model.
+Increased geographic coverage from 94.8% to 99.99% by fixing an ingestion defect (1 of 150 NSPL files) and adding ONS-first postcode reconciliation.
+Added failure alerting (Discord webhook), atomic reference-table reloads, dbt data quality tests and GitHub Actions CI that builds the Airflow and dbt images and tests the dbt project on every push; verified end to end with a clean clone-and-run.
+Delivered a three-tab Metabase dashboard on the gold layer (data quality KPIs, price trends and top districts by CAGR, segmentation by property type), flagging price outliers above £10M and applying minimum-sample rules to keep metrics reliable.
 
 ### - Remote Data Engineer ETL Pipeline | remote-job-pipeline
 <a href="https://github.com/ananurkaromah/remote-job-pipeline">Repo</a>
